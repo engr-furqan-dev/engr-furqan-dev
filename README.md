@@ -7,11 +7,19 @@
 <a href="https://github.com/engr-furqan-dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Cross-platform+apps+with+Flutter;Fast%2C+SEO-ready+websites+with+Angular+SSR;Firebase+backends%2C+Cloud+Functions+%26+payments;From+idea+to+production" alt="Typing intro" /></a>
 
 <p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <a href="mailto:syedfurqanhaider1214@gmail.com"><img src="https://img.shields.io/badge/Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://snatech.co.uk"><img src="https://img.shields.io/badge/SNA%20Tech-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <!-- <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=engr-furqan-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
 
